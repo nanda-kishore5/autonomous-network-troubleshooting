@@ -1,0 +1,16 @@
+incident_id,timestamp,component,log_level,message,source
+INC-1024,2026-12-20T09:00:00,Fiber Backhaul,WARNING,Optical receive power declining,Fiber_Backhaul_SYSLOG
+INC-1024,2026-12-20T09:00:00,Fiber Backhaul,ERROR,Optical signal below recommended threshold,Fiber_Backhaul_SYSLOG
+INC-1024,2026-12-20T09:00:00,Transport Router,ERROR,Interface packet drops increasing,Transport_Router_SYSLOG
+INC-1024,2026-12-20T09:00:00,5G RAN,WARNING,Elevated radio access latency,5G_RAN_SYSLOG
+INC-1024,2026-12-20T09:00:00,5G Core,ERROR,Session establishment timeout,5G_Core_SYSLOG
+INC-1025,2026-12-20T10:00:00,5G RAN,WARNING,PRB utilization approaching capacity,5G_RAN_SYSLOG
+INC-1025,2026-12-20T10:00:00,5G RAN,ERROR,Radio scheduling congestion detected,5G_RAN_SYSLOG
+INC-1026,2026-12-20T11:00:00,5G Core,WARNING,AMF CPU utilization increasing,5G_Core_SYSLOG
+INC-1026,2026-12-20T11:00:00,5G Core,ERROR,AMF worker pool exhausted,5G_Core_SYSLOG
+INC-1026,2026-12-20T11:00:00,5G Core,ERROR,Session request processing timeout,5G_Core_SYSLOG
+INC-1027,2026-12-20T12:00:00,Transport Router,WARNING,Interface error counter increasing,Transport_Router_SYSLOG
+INC-1027,2026-12-20T12:00:00,Transport Router,ERROR,CRC errors detected on uplink,Transport_Router_SYSLOG
+INC-1027,2026-12-20T12:00:00,Transport Router,ERROR,Packet forwarding drops detected,Transport_Router_SYSLOG
+INC-1028,2026-12-20T13:00:00,RAN Aggregation,WARNING,Input voltage fluctuation detected,RAN_Aggregation_SYSLOG
+INC-1028,2026-12-20T13:00:00,RAN Aggregation,ERROR,Power supply instability detected,RAN_Aggregation_SYSLOG

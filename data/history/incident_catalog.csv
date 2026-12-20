@@ -1,0 +1,6 @@
+incident_id,scenario,severity,affected_sites,subscriber_impact,status
+INC-1024,Fiber backhaul degradation,Critical,12,8500,Open
+INC-1025,RAN capacity overload,High,1,1200,Open
+INC-1026,5G Core session failures,Critical,6,4200,Open
+INC-1027,Transport packet loss,High,2,1800,Open
+INC-1028,Site power instability,Medium,1,450,Open

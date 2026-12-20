@@ -1,0 +1,157 @@
+{
+    "network": "Synthetic 5G Telecom Network",
+    "description": "Hierarchical network topology for RCA investigation",
+    "nodes": [
+        {
+            "id": "CORE-001",
+            "name": "5G Core",
+            "type": "5G Core"
+        },
+        {
+            "id": "RTR-001",
+            "name": "Transport Router",
+            "type": "Transport Router"
+        },
+        {
+            "id": "FBR-001",
+            "name": "Fiber Backhaul Segment",
+            "type": "Fiber Backhaul"
+        },
+        {
+            "id": "RAN-AGG-001",
+            "name": "RAN Aggregation",
+            "type": "RAN Aggregation"
+        },
+        {
+            "id": "SITE-001",
+            "name": "Radio Site 001",
+            "type": "5G RAN Site"
+        },
+        {
+            "id": "SITE-002",
+            "name": "Radio Site 002",
+            "type": "5G RAN Site"
+        },
+        {
+            "id": "SITE-003",
+            "name": "Radio Site 003",
+            "type": "5G RAN Site"
+        },
+        {
+            "id": "SITE-004",
+            "name": "Radio Site 004",
+            "type": "5G RAN Site"
+        },
+        {
+            "id": "SITE-005",
+            "name": "Radio Site 005",
+            "type": "5G RAN Site"
+        },
+        {
+            "id": "SITE-006",
+            "name": "Radio Site 006",
+            "type": "5G RAN Site"
+        },
+        {
+            "id": "SITE-007",
+            "name": "Radio Site 007",
+            "type": "5G RAN Site"
+        },
+        {
+            "id": "SITE-008",
+            "name": "Radio Site 008",
+            "type": "5G RAN Site"
+        },
+        {
+            "id": "SITE-009",
+            "name": "Radio Site 009",
+            "type": "5G RAN Site"
+        },
+        {
+            "id": "SITE-010",
+            "name": "Radio Site 010",
+            "type": "5G RAN Site"
+        },
+        {
+            "id": "SITE-011",
+            "name": "Radio Site 011",
+            "type": "5G RAN Site"
+        },
+        {
+            "id": "SITE-012",
+            "name": "Radio Site 012",
+            "type": "5G RAN Site"
+        },
+        {
+            "id": "SITE-013",
+            "name": "Radio Site 013",
+            "type": "5G RAN Site"
+        }
+    ],
+    "links": [
+        {
+            "source": "CORE-001",
+            "target": "RTR-001"
+        },
+        {
+            "source": "RTR-001",
+            "target": "FBR-001"
+        },
+        {
+            "source": "FBR-001",
+            "target": "RAN-AGG-001"
+        },
+        {
+            "source": "RAN-AGG-001",
+            "target": "SITE-001"
+        },
+        {
+            "source": "RAN-AGG-001",
+            "target": "SITE-002"
+        },
+        {
+            "source": "RAN-AGG-001",
+            "target": "SITE-003"
+        },
+        {
+            "source": "RAN-AGG-001",
+            "target": "SITE-004"
+        },
+        {
+            "source": "RAN-AGG-001",
+            "target": "SITE-005"
+        },
+        {
+            "source": "RAN-AGG-001",
+            "target": "SITE-006"
+        },
+        {
+            "source": "RAN-AGG-001",
+            "target": "SITE-007"
+        },
+        {
+            "source": "RAN-AGG-001",
+            "target": "SITE-008"
+        },
+        {
+            "source": "RAN-AGG-001",
+            "target": "SITE-009"
+        },
+        {
+            "source": "RAN-AGG-001",
+            "target": "SITE-010"
+        },
+        {
+            "source": "RAN-AGG-001",
+            "target": "SITE-011"
+        },
+        {
+            "source": "RAN-AGG-001",
+            "target": "SITE-012"
+        },
+        {
+            "source": "RAN-AGG-001",
+            "target": "SITE-013"
+        }
+    ]
+}

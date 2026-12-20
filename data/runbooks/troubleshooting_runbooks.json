@@ -1,0 +1,81 @@
+[
+    {
+        "runbook_id": "RB-001",
+        "component": "Fiber Backhaul",
+        "condition": "Optical signal degradation",
+        "indicators": [
+            "Optical receive power declining",
+            "Optical power below threshold",
+            "Transport packet loss following optical degradation"
+        ],
+        "recommended_actions": [
+            "Inspect the affected fiber segment",
+            "Verify optical transmit and receive power levels",
+            "Inspect fiber connectors and splices",
+            "Escalate to the fiber maintenance team"
+        ],
+        "requires_human_approval": true
+    },
+    {
+        "runbook_id": "RB-002",
+        "component": "5G RAN",
+        "condition": "Radio resource congestion",
+        "indicators": [
+            "High PRB utilization",
+            "Radio scheduling congestion"
+        ],
+        "recommended_actions": [
+            "Review cell utilization",
+            "Evaluate capacity expansion",
+            "Review load balancing opportunities"
+        ],
+        "requires_human_approval": true
+    },
+    {
+        "runbook_id": "RB-003",
+        "component": "5G Core",
+        "condition": "AMF resource exhaustion",
+        "indicators": [
+            "AMF CPU utilization increasing",
+            "AMF worker pool exhausted",
+            "Session processing timeout"
+        ],
+        "recommended_actions": [
+            "Inspect AMF resource utilization",
+            "Review service logs",
+            "Evaluate resource scaling"
+        ],
+        "requires_human_approval": true
+    },
+    {
+        "runbook_id": "RB-004",
+        "component": "Transport Router",
+        "condition": "Router interface errors",
+        "indicators": [
+            "CRC errors",
+            "Packet forwarding drops",
+            "Increasing interface error counters"
+        ],
+        "recommended_actions": [
+            "Inspect router interface counters",
+            "Check interface health",
+            "Review transport path configuration"
+        ],
+        "requires_human_approval": true
+    },
+    {
+        "runbook_id": "RB-005",
+        "component": "RAN Aggregation",
+        "condition": "Power supply instability",
+        "indicators": [
+            "Input voltage fluctuation",
+            "Power supply instability"
+        ],
+        "recommended_actions": [
+            "Inspect power supply readings",
+            "Verify power connections",
+            "Escalate to site maintenance"
+        ],
+        "requires_human_approval": true
+    }
+]

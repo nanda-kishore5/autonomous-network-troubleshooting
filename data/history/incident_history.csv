@@ -1,0 +1,6 @@
+incident_id,component,root_cause,symptoms,resolution,resolution_status
+HIST-001,Fiber Backhaul,Fiber connector degradation,"Packet loss, RAN latency, session failures",Fiber connector inspection and cleaning,Resolved
+HIST-002,5G RAN,Radio resource congestion,High PRB utilization and slow speeds,Capacity optimization,Resolved
+HIST-003,5G Core,AMF resource exhaustion,Session establishment failures,Service resource investigation,Resolved
+HIST-004,Transport Router,Router interface errors,CRC errors and packet loss,Interface inspection,Resolved
+HIST-005,RAN Aggregation,Power supply instability,Site availability degradation,Power supply inspection,Resolved
